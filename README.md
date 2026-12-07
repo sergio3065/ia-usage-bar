@@ -1,5 +1,7 @@
 # IA Usage Bar
 
+<img src="assets/AppIcon.svg" alt="Logo do IA Usage Bar" width="96">
+
 Acompanhe as cotas do **Codex** e do **Claude Code** na barra de menus do macOS. O app consulta os dois serviços a cada minuto e calcula um orçamento diário para distribuir o saldo semanal até a renovação.
 
 ![Prévia da barra de menus do macOS com os indicadores do Codex e do Claude Code](docs/barra-de-menus.png)
